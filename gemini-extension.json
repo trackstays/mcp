@@ -1,0 +1,10 @@
+{
+  "name": "trackstays",
+  "version": "1.0.0",
+  "description": "See which hotel bookings you can still cancel for free, and keep all your hotel stays in one place.",
+  "mcpServers": {
+    "trackstays": {
+      "httpUrl": "https://trackstays.com/mcp"
+    }
+  }
+}

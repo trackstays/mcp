@@ -1,0 +1,20 @@
+{
+  "name": "trackstays",
+  "version": "1.0.0",
+  "description": "See which hotel bookings you can still cancel for free, and keep all your hotel stays in one place.",
+  "author": {
+    "name": "TrackStays",
+    "url": "https://trackstays.com"
+  },
+  "homepage": "https://trackstays.com/mcp",
+  "repository": "https://github.com/trackstays/mcp",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "hotels",
+    "hotel-bookings",
+    "free-cancellation",
+    "trips",
+    "mcp"
+  ]
+}

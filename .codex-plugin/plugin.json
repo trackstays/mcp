@@ -1,0 +1,42 @@
+{
+  "name": "trackstays",
+  "version": "1.0.0",
+  "description": "See which hotel bookings you can still cancel for free, and keep all your hotel stays in one place.",
+  "author": {
+    "name": "TrackStays",
+    "url": "https://trackstays.com"
+  },
+  "homepage": "https://trackstays.com/mcp",
+  "repository": "https://github.com/trackstays/mcp",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "hotels",
+    "hotel-bookings",
+    "free-cancellation",
+    "trips",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "TrackStays",
+    "shortDescription": "Hotel stays and free cancellation",
+    "longDescription": "TrackStays keeps your hotel bookings in one timeline and reminds you before free cancellation ends. Ask which hotels you can still cancel for free, find two bookings for the same night, save a confirmation, check your free nights and points, and count your hotel nights. TrackStays does not search for hotels, show live prices, or make or cancel bookings.",
+    "developerName": "TrackStays",
+    "category": "Travel",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://trackstays.com",
+    "supportURL": "https://trackstays.com/support",
+    "privacyPolicyURL": "https://trackstays.com/privacy",
+    "termsOfServiceURL": "https://trackstays.com/terms",
+    "defaultPrompt": [
+      "Which of my hotels can I still cancel for free this month?",
+      "Do I hold two hotels for the same night?",
+      "Save this hotel confirmation to TrackStays."
+    ]
+  }
+}

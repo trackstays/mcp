@@ -1,0 +1,15 @@
+{
+  "name": "trackstays",
+  "owner": {
+    "name": "TrackStays",
+    "url": "https://trackstays.com"
+  },
+  "plugins": [
+    {
+      "name": "trackstays",
+      "source": "./",
+      "description": "See which hotel bookings you can still cancel for free, and keep all your hotel stays in one place. Run /trackstays:setup to start.",
+      "homepage": "https://trackstays.com/mcp"
+    }
+  ]
+}

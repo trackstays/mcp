@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trackstays": {
+      "type": "http",
+      "url": "https://trackstays.com/mcp"
+    }
+  }
+}
